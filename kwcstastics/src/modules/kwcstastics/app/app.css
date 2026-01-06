@@ -1,0 +1,82 @@
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 16px;
+  border: 1px solid #0000001A
+}
+
+.title {
+  font-size: 16px;
+  color: #0A0A0A;
+  margin-bottom: 12px;
+}
+
+.chart {
+  display: flex;
+}
+
+.y-axis {
+  width: 64px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-end;
+  color: #666;
+  font-size: 12px;
+  padding: 4px 8px 0 0;
+}
+
+.plot {
+  position: relative;
+  flex: 1;
+  border-left: 2px solid #777;
+  border-bottom: 2px solid #777;
+  border-radius: 0 0 8px 0;
+  min-height: 220px;
+}
+
+.grid {
+  position: absolute;
+  inset: 0;
+  background-image: repeating-linear-gradient(to bottom, transparent 0 44px, #e9e9e9 44px 45px), repeating-linear-gradient(to right, transparent 0 220px, #e9e9e9 220px 221px);
+  pointer-events: none;
+}
+
+.bars {
+  position: absolute;
+  inset: 0 8px 24px 8px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+}
+
+.bar {
+  width: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.bar-body {
+  width: 100%;
+  height: var(--h, 50%);
+  border-radius: 10px 10px 0 0;
+}
+
+.label {
+  font-size: 14px;
+  color: #666;
+}
+
+.online .bar-body,
+.offline .bar-body {
+  background: #639cff;
+}
+
+.refund .bar-body {
+  background: #3ac7b7;
+}
+.card { background: #fff; border: 1px solid #eee; border-radius: 14px; padding: 16px; }
+.title { font-size: 16px; color: #333; margin-bottom: 12px; }
+.chart-host { width: 100%; height: 260px; }

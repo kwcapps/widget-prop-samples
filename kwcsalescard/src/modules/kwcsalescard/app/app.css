@@ -1,0 +1,44 @@
+.wrap {
+  padding: 24px;
+  border: 1px solid #0000001A;
+  border-radius: 8px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  color: #0A0A0A;
+  margin-bottom: 30px;
+}
+
+.icon-eye {
+  border: none;
+  background: transparent;
+  padding: 0;
+  line-height: 0;
+  cursor: pointer;
+  color: #8c8c8c;
+}
+
+.icon-eye:hover {
+  color: #333;
+}
+
+.icon-eye svg {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+.card-row {
+  display: flex;
+  background: #fff;
+  gap: 24px;
+}
+
+card-card-item {
+  display: block;
+  flex: 1;
+}

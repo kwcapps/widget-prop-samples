@@ -1,0 +1,37 @@
+<template>
+    <div class="wrap">
+        <div class="header"><span>今日销售额概览</span>
+            <button class="icon-eye" aria-label="查看隐私切换">
+                <template kwc:if={isMasked}>
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M1.37465 8.232C1.31909 8.08232 1.31909 7.91767 1.37465 7.768C1.91578 6.4559 2.83432 5.33402 4.01383 4.5446C5.19333 3.75517 6.58068 3.33374 7.99998 3.33374C9.41929 3.33374 10.8066 3.75517 11.9861 4.5446C13.1656 5.33402 14.0842 6.4559 14.6253 7.768C14.6809 7.91767 14.6809 8.08232 14.6253 8.232C14.0842 9.54409 13.1656 10.666 11.9861 11.4554C10.8066 12.2448 9.41929 12.6663 7.99998 12.6663C6.58068 12.6663 5.19333 12.2448 4.01383 11.4554C2.83432 10.666 1.91578 9.54409 1.37465 8.232Z"
+                        stroke="#101828" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round" />
+                    <path
+                        d="M8 10C9.10457 10 10 9.10457 10 8C10 6.89543 9.10457 6 8 6C6.89543 6 6 6.89543 6 8C6 9.10457 6.89543 10 8 10Z"
+                        stroke="#101828" stroke-width="1.33333" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                </template>
+                <template kwc:else>
+                    <svg class="closed" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#101828" stroke-width="1.8">
+                        <path d="M1 12c2.8-5 7.2-7.5 11-7.5s8.2 2.5 11 7.5c-2.8 5-7.2 7.5-11 7.5s-8.2-2.5-11-7.5z"></path>
+                        <line x1="3" y1="3" x2="21" y2="21"></line>
+                    </svg>
+                </template>
+            </button>
+            </div>
+        <div class="card-row">
+            <template for:each={cardItem} for:item="item">
+                <kwcsalescard-card-item variant={item.variant} key={item.title}>
+                    <span slot="title">{item.title}</span>
+                    <template kwc:if={isMasked}>
+                    <span slot="amount">{item.privateVal}</span>
+                    </template>
+                    <template kwc:else>
+                    <span slot="amount">{item.amount}</span>
+                    </template>
+                </kwcsalescard-card-item>
+            </template>
+        </div>
+    </div>
+</template>

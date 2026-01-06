@@ -1,0 +1,68 @@
+/* card/src/modules/card/cardItem/cardItem.css */
+:host {
+  display: block;
+  flex: 1;
+}
+
+.card-item {
+  border-radius: 10px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+  color: #4A5565;
+  line-height: 1.5;
+}
+
+.status-icon {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.amount {
+  color: #101828;
+  line-height: 1.5;
+  font-size: 16px;
+}
+
+.extra {
+  color: #999;
+}
+
+.variant-success .card-item {
+  background: #F2FFF5;
+}
+
+.variant-info .card-item {
+  background: #F2F9FF;
+}
+
+.variant-danger .card-item {
+  background: #FEF2F2;
+}
+
+.variant-warning .card-item {
+  background: #FFF6EB;
+}
+
+.variant-danger .amount {
+  color: #d9363e;
+}
